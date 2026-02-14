@@ -1,5 +1,10 @@
 # HRMS Lite - Backend
 
+- Backend API for HRMS Lite (Human Resource Management System) built with FastAPI, SQLAlchemy, and SQLite.
+- **Backend deployed service (Render)** - `https://hrms-web-lite.onrender.com/api/docs`
+- **Link to frontend repository** - `https://github.com/naveendev250/hrms_ui_lite`
+- **Frontend deployed on vercel** - `https://hrms-ui-lite.vercel.app/`
+
 ## Important
 > **The `Render` service might slow down after period of inactivity. So when opening, please wait a little while as it can take upto 50 seconds for it to work again properly (according to render).**
 
